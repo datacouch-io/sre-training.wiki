@@ -1,4 +1,4 @@
-Welcome to the HPE-SRE courseware
+Welcome to the SRE courseware
 
 ## Prometheus
 - [Introduction](./start)
